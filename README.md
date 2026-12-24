@@ -1,34 +1,27 @@
-# Hello there 👋 My name is Thuc Cao
+# Thuc Cao
 
-I'm a senior at Rutgers University–New Brunswick studying Data Science (minors in Economics & Statistics)!
+Data Science Associate at 3Kalo Texas Corp in Garland, Texas. I build forecasting and risk models in
+Python, SQL and R, and test them on data they have not seen.
 
-- 🔭 I'm currently working on forecasting and data science projects
-- 🌱 I'm learning time series forecasting, machine learning, and financial analytics
-- 😄 Pronouns: he/him/his
-- ⚡ Fun fact: I love playing table tennis and badminton!
-- 📫 How to reach me: duythuccao@outlook.com
+B.S. in Data Science, minors in Economics and Statistics, Rutgers University, May 2026.
 
----
+**[Website](https://duythuccao.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/thucduycao/)** · **[duythuccao@outlook.com](mailto:duythuccao@outlook.com)**
 
-## I'm currently learning
+## Projects
 
-- Time Series Forecasting
-- Machine Learning
-- Econometrics
-- Financial Data Analysis
+| Project | What it found | Tools |
+|---|---|---|
+| [Receivables risk engine](https://github.com/DuyThucCao/receivables-recon-risk-engine) | Cash forecast bands of 80% and 95% covered 79.1% and 96.1% of 741 simulated weeks | Python, SQL, PostgreSQL |
+| [Market volatility](https://github.com/DuyThucCao/market-volatility-risk-assessment) | A GARCH VaR model was exceeded on 5.4% of 501 out-of-sample days, against 5% expected | Python, arch, Streamlit |
+| [GDP growth forecasting](https://github.com/DuyThucCao/gdp-growth-forecasting) | Ridge cut error by 53% against a random walk, but the historical average did just as well | Python, scikit-learn |
+| [NBA models against the market](https://github.com/DuyThucCao/nba-win-probability-markets) | Closing odds beat the model on 19,822 games (Brier 0.2055 against 0.2141) | Python, Elo |
+| [Portfolio optimizer](https://github.com/DuyThucCao/risk-aware-portfolio-optimizer) | Realistic constraints lowered risk and turnover, not the gap to equal weight on Sharpe ratio | Python, CVXPY |
+| [Healthcare billing](https://github.com/DuyThucCao/healthcare-data-analysis) | Patient and admission data explain 0.03% of billing variance in a synthetic data set | R, tidymodels |
+| [Student performance](https://github.com/DuyThucCao/student-performance-analysis) | Test scores track GPA in only one of four majors | R, plotly |
 
----
+## Tools
 
-## Tech Stack
+Python (pandas, NumPy, statsmodels, scikit-learn), SQL, PostgreSQL, SQL Server, R (tidyverse), Power BI,
+Tableau, Streamlit, Excel, Git
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
+He/him. I speak Vietnamese and English, and play table tennis and badminton.
