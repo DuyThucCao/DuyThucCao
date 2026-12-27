@@ -4,7 +4,7 @@
 
 I build econometric, forecasting, and quantitative risk systems in **Python, SQL, and R**—grounded in strict data reconciliation, automated testing, and honest out-of-sample evaluation.
 
-**[Portfolio Website](https://duythuccao.github.io/)** · **[Resume (PDF)](https://duythuccao.github.io/ThucCao_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/thucduycao/)** · **[duythuccao@outlook.com](mailto:duythuccao@outlook.com)**
+**[Portfolio Website](https://sites.google.com/view/thuccao)** · **[Resume (PDF)](https://duythuccao.github.io/ThucCao_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/thucduycao/)** · **[duythuccao@outlook.com](mailto:duythuccao@outlook.com)**
 
 ---
 
